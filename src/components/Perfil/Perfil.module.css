@@ -1,0 +1,20 @@
+.header{
+    background-color: var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 180px 0 40px;
+    margin-bottom: 80px;
+}
+.avatar{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid var(--secundary-color);
+}
+
+.name{
+    margin-top: 20px;
+    font-size: 18px;
+    color: var(--secundary-color);
+}
